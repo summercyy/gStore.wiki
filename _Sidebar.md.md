@@ -1,0 +1,2 @@
+*[[Home|/]]
+*[Website](http://gstore-pku.com)
