@@ -1,3 +1,3 @@
-*[Home](/)
+[Home](./)
 
-*[Website](http://gstore-pku.com)
+[Website](http://gstore-pku.com)
