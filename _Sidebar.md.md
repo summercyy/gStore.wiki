@@ -1,4 +1,4 @@
-[Home](./)
+[Wiki Home](./)
 
 [Website](http://gstore-pku.com)
 
