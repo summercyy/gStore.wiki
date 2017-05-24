@@ -1,1 +1,0 @@
-![gStore_logo](http://mail.pku.edu.cn/coremail/s/preview/~d5N4uLR212QYWsoNF0EFK+3lh9zA0zg+c8mfX3MTsw4=~/2:1tbiAgAMB1Py7cV11gAVs2/OrHx/_116280001.png)
