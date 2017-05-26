@@ -9,3 +9,11 @@ Use make clean command to clean all objects, executables, and use make dist comm
 You are free to modify the source code of gStore and create your own project while respecting our work, and type make tarball command to compress all useful files into a .tar.gz file, which is easy to carry. 
 
 Type `make gtest` to compile the gtest program if you want to use this test utility. You can see the [[How To Use|How-To-Use]] for details of gtest program.
+
+# Previous
+
+[[Basic Introduction|Basic-Introduction]]
+
+# Next
+
+[[How To Use|How-To-Use]]
