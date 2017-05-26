@@ -8,7 +8,7 @@ The gStore project is supported by the National Science Foundation of China (NSF
 
 # Why gStore
 
-After a series of test, we analyse and keep the result in [[Test Results|Test-Results]]. gStore runs faster to answer complicated queries(for example, contain circles) than other database systems. For simple queries, both gStore and other database systems work well.   
+After a series of test, we analyse and keep the result in Test Results. gStore runs faster to answer complicated queries(for example, contain circles) than other database systems. For simple queries, both gStore and other database systems work well.   
 
 In addition, now is the big data era and more and more structured data is coming, while the original relational database systems(or database systems based on relational tables) cannot deal with them efficiently. In contrast, gStore can utilize the features of graph data structures, and improve the performance.  
 
