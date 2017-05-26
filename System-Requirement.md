@@ -27,6 +27,10 @@ We have tested on linux server with CentOS 6.2 x86_64 and CentOS 6.6 x86_64. The
 while in Ubuntu you can directly install it by ’apt-get install ccache’ comand. If you can not install ccache(or maybe you do not want to), please go to modify the makefle(just change the CC variable to g++).
 8. Any other questions, please go to [[FAQ|FAQ]] page.
 
+#Previous
+
+[Wiki Home](./)
+
 # Next
 
 [[Basic Introduction|Basic-Introduction]]
