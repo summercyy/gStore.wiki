@@ -233,7 +233,7 @@ All logs produced by this program are in TSV format(separated with ‘\t’), yo
 
 To use full_test.sh utility, please download the database system which you want to tats and compare, and set the exact position of database systems and datasets in this script. The name strategy should be the same as the requirements of gtest, as well as the logs strategy.
 
-Only gStore and Jena are tested and compared in this script, but it is easy to add other database systems, if you would like to spend some time on reading this script. You may go to [[Test Report|Test-Report]] or [[FAQ|FAQ]] for help if you encounter a problem.
+Only gStore and Jena are tested and compared in this script, but it is easy to add other database systems, if you would like to spend some time on reading this script. You may go to Test Report or [[FAQ|FAQ]] for help if you encounter a problem.
 
 # Previous
 
