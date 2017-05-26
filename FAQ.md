@@ -41,3 +41,7 @@ Please use ./gserver command to start up a gStore server first, and notice that 
 
 ### When I use the Java API to write my own program, it reports “not found main class” error?  
 Please ensure that you include the position of your own program in class path of java. The whole command should be something like java -cp /home/bookug/project/devGstore/api/java/lib/GstoreJavaAPI.jar:.JavaAPIExample, and the “:.” in this command cannot be neglected.
+
+# Previous 
+
+[[Use gStore in Web|Use-gStore-in-Web]]
