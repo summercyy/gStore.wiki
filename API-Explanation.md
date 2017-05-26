@@ -234,3 +234,11 @@ Notice:
 ## Run
 
 You are advised to see gStore/api/python/example/PythonAPIExample for examples on how to use python API. Python file doesn’t need compiling, and you can run it directly.
+
+# Previous
+
+[[How To Use|How-To-Use]]
+
+# Next
+
+[[Use gStore in Web|Use-gStore-in-Web]]
