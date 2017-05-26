@@ -112,3 +112,10 @@ As you can see in the code, we use an `<input>` element to get the database name
 
 Finally, don’t forget to start gserver on your server. 
 
+# Previous
+
+[[API Explanation|API-Explanation]]
+
+# Next
+
+[[FAQ|FAQ]]
