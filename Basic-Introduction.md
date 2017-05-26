@@ -17,3 +17,11 @@ What is more, gStore is a high-extensible project. Many new ideas of graph datab
 # Open Source
 
 The gStore source code is available as open-source code under the BSD license. You are welcome to use gStore, report bugs or suggestions, or join us to make gStore better. It is also allowed for you to build all kinds of applications based on gStore, while respecting our work.
+
+# Previous
+
+[[System Requirement|System-Requirement]]
+
+# Next
+
+[[Install Guide|Install-Guide]]
