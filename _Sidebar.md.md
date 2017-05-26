@@ -16,8 +16,6 @@
 
 [[FAQ|FAQ]]
 
-[[Test Result|Test-Result]]
-
 [[Changelog|Changelog]]
 
 [[Legal issues|Legal-issues]]
