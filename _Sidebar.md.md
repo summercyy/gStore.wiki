@@ -12,9 +12,11 @@
 
 [[API Explanation|API-Explanation]]
 
-[[Project Structure|Project-Structure]]
+[[Use gStore in Web|Use-gStore-in-Web]]
 
 [[FAQ|FAQ]]
+
+[[Test Result|Test-Result]]
 
 [[Changelog|Changelog]]
 
